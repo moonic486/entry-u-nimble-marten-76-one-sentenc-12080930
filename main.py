@@ -4,7 +4,7 @@ from pathlib import Path
 
 SENTENCE = (
     "Somewhere out there, you're 'the nice stranger from earlier,' "
-    "and someone is still smiling about it over dinner."
+    "and the story gets a little better every time they tell it."
 )
 
 
